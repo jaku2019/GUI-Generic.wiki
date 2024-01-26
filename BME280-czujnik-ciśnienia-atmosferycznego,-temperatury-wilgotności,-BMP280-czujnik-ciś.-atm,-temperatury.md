@@ -20,5 +20,5 @@ Po podpięciu i konfiguracji urządzeń w SUPLI należy wybrać adresy najlepiej
 **Oba czujniki możemy rozróżnić tym, iż BME ma na płytce obudowę metalową z podstawą kwadratu BMP zaś prostokąta**<HR>
 BMP280 poniżej
 ![BMP280](https://www.ebmia.pl/275411-large_default/bmp280-czujnik-cisnienia-i-temperatury-arduino.jpg)<BR><HR>
-BME280 poniżej
+BME280 poniżej<BR>
 ![BME280](https://cdn2.botland.com.pl/44358-pdt_540/bme280-czujnik-wilgotnosci-temperatury-oraz-cisnienia-110kpa-i2cspi-33v.jpg)
