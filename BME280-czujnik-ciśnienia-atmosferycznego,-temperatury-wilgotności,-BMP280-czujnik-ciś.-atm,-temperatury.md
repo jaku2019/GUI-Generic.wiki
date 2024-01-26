@@ -22,3 +22,5 @@ BMP280 poniżej
 ![BMP280](https://www.ebmia.pl/275411-large_default/bmp280-czujnik-cisnienia-i-temperatury-arduino.jpg)<BR><HR>
 BME280 poniżej<BR>
 ![BME280](https://cdn2.botland.com.pl/44358-pdt_540/bme280-czujnik-wilgotnosci-temperatury-oraz-cisnienia-110kpa-i2cspi-33v.jpg)
+<BR>
+![TYł](https://cdn1.botland.com.pl/44359/bme280-czujnik-wilgotnosci-temperatury-oraz-cisnienia-110kpa-i2cspi-33v.jpg)
