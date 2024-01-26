@@ -26,3 +26,4 @@ Krańcówki mogą być różne, przykłady krańcówek:
 - czujnik wiatru,
 - i wszystkie inne, które działają na zasadzie włącz/wyłącz przy spełnieniu danego warunku.
  
+Zastosowanie krańcówek - oczywiście funkcja alarmowa w przypadku jakiegoś zdarzenia np. pożar czy zalanie, ale również funkcja informacyjna - otwarcie bramy, okna.  O krańcówki można oprzeć konfigurację scen. Np. po otwarciu bramy - zamknij po 3 minutach. Po otwarciu okna gdy temperatura na zewnątrz wynosi poniżej temperatury 15 st C, wyłącz ogrzewanie od razu, gdy okno jest otwarte dłużej niż 5 minut wyłącz ogrzewanie .... itp
