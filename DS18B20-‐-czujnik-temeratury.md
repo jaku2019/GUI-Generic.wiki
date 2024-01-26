@@ -1,7 +1,7 @@
 Nazwa: DS18B20<BR>
 Czujnik: temperatury -55 do +125 stopni C;<BR>
-dokładność 0,5 stopnia C -10 do +85 st. C<BR>
-Piny: GND; V od 3 do 5,5; Data - do dowolnego wolnego pinu<BR>
+dokładność 0,5 stopnia C w przedziale od (-10) do (+85) st. C<BR>
+Piny: GND - masa; V od 3 do 5,5; Data - do dowolnego wolnego pinu<BR>
 
 Urządzenia fabryczne, w których zastosowano dany czujnik:
 - 
