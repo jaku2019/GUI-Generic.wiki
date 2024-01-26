@@ -4,7 +4,7 @@ dokładność 0,5 stopnia C w przedziale od (-10) do (+85) st. C<BR>
 Piny: GND - masa; V od 3 do 5,5; Data - do dowolnego wolnego pinu<BR>
 
 Urządzenia fabryczne, w których zastosowano dany czujnik:
-- 
+- większość 
 
 Uwagi:<br>
 1.Można zastosować do 8 czujników do jednej płytki<br>
